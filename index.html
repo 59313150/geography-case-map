@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>地理の事例マップ</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>地理の事例マップ</h1>
+    <p>表示テスト中（事例はすべて仮データです）</p>
+  </header>
+
+  <main>
+    <div id="map" aria-label="事例の世界地図"></div>
+
+    <aside>
+      <h2 id="panel-title">国を選んでください</h2>
+      <div id="country-buttons"></div>
+      <ul id="case-list"></ul>
+    </aside>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

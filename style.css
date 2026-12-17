@@ -26,6 +26,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 body {
   margin: 0;
   height: 100vh;
@@ -39,6 +43,10 @@ body {
 }
 
 header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
   padding: 12px 20px;
   border-bottom: 1px solid var(--line);
 }
@@ -52,6 +60,62 @@ header p {
   margin: 0;
   font-size: 0.85rem;
   color: var(--sub-text);
+}
+
+#logout-button,
+#login-button,
+#country-buttons button {
+  padding: 6px 12px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+#login {
+  padding: 32px 16px;
+}
+
+#login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 360px;
+  margin: 0 auto;
+  padding: 20px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+#login-form h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+#login-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#login-form input {
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+}
+
+#login-form #login-button {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+#login-message {
+  margin: 0;
+  font-size: 0.9rem;
 }
 
 main {
@@ -89,16 +153,6 @@ aside h2 {
   gap: 8px;
 }
 
-#country-buttons button {
-  padding: 6px 12px;
-  border: 1px solid var(--accent);
-  border-radius: 6px;
-  background: transparent;
-  color: var(--text);
-  font: inherit;
-  cursor: pointer;
-}
-
 #country-buttons button[aria-pressed="true"] {
   background: var(--accent);
   color: var(--accent-text);
@@ -123,6 +177,8 @@ aside h2 {
 #case-list p {
   margin: 4px 0 0;
   font-size: 0.9rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 #case-list .unit {

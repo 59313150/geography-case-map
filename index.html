@@ -9,11 +9,28 @@
 </head>
 <body>
   <header>
-    <h1>地理の事例マップ</h1>
-    <p>表示テスト中（事例はすべて仮データです）</p>
+    <div>
+      <h1>地理の事例マップ</h1>
+      <p>招待された人だけが利用できます</p>
+    </div>
+    <button type="button" id="logout-button" hidden>ログアウト</button>
   </header>
 
-  <main>
+  <section id="login">
+    <form id="login-form">
+      <h2>ログイン</h2>
+      <label>メールアドレス
+        <input type="email" id="email" autocomplete="username" required>
+      </label>
+      <label>パスワード
+        <input type="password" id="password" autocomplete="current-password" required>
+      </label>
+      <button type="submit" id="login-button">ログインする</button>
+      <p id="login-message" role="alert"></p>
+    </form>
+  </section>
+
+  <main id="app" hidden>
     <div id="map" aria-label="事例の世界地図"></div>
 
     <aside>
@@ -24,6 +41,7 @@
   </main>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
